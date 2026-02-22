@@ -197,7 +197,7 @@ The app is fully static (no API routes, no server-side data fetching) and works 
 - [ ] Team competitions
 
 ### v2.0 — Platform
-- [ ] React Native mobile app
+- [x] React Native mobile app (Expo SDK 54) — see `../flag-quiz-mobile/`
 - [ ] Spaced repetition algorithm (SM-2) replacing simple weights
 - [ ] AI-generated hints ("This flag has a crescent moon...")
 - [ ] Custom quiz builder (pick your own flag pool)
