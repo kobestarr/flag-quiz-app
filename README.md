@@ -198,6 +198,7 @@ The app is fully static (no API routes, no server-side data fetching) and works 
 
 ### v2.0 — Platform
 - [x] React Native mobile app (Expo SDK 54) — see `../flag-quiz-mobile/`
+- [x] iOS App Store submission (Kobi's SGS Flag Quiz) — pending Apple review
 - [ ] Spaced repetition algorithm (SM-2) replacing simple weights
 - [ ] AI-generated hints ("This flag has a crescent moon...")
 - [ ] Custom quiz builder (pick your own flag pool)
